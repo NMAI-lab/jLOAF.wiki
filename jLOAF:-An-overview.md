@@ -1,14 +1,14 @@
 ## This framework functions in the following manner:
 
-                                                  Gathers Data
-                                                       |
-                                             Creates a CaseBase 
-                                                       |
-                                            (Optional) Preprocessing 
-                                                       |
-                                           Choose learning algorithm
-                                                       |
-                                 Testing learned behavior || running an agent in an environment
+                                               Gathers Data
+                                                    |
+                                           Creates a CaseBase 
+                                                    |
+                                         (Optional) Preprocessing 
+                                                    |
+                                        Choose learning algorithm
+                                                    |
+                             Testing learned behavior || running an agent in an environment
 
 ## Gathering Data, Creates a CaseBase:
 The user is required to provide log files of behavior of an expert. These log files don't have to be in any specific format, however the user is required to write a LogFile2CaseBase.java file converts the log file into a format that fits within the bounds of the framework. Further information on this can be found in the Input and Action classes.
