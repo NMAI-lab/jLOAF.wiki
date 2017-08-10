@@ -1,4 +1,5 @@
-![highLevel](HighLevelJLOAF.png)## HOME
+## HOME
+![highLevel](https://github.com/sachag678/JLOAF/blob/master/UML/HighLevelJLOAF.png)
 This page contains the links to the individual UML pages. Please see below for the links.
 
 1. [UML: INPUT](https://github.com/sachag678/JLOAF/wiki/UML:-Input)
