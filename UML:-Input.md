@@ -1,1 +1,1 @@
-this page has the UML diagram that explains the structure of the input in the Jloaf framework
+This page has the UML diagram that explains the structure of the input in the jLOAF framework
