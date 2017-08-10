@@ -1,0 +1,1 @@
+this page has the UML diagram that explains the structure of the input in the Jloaf framework
