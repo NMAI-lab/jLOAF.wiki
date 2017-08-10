@@ -1,8 +1,13 @@
 ## HOME
 This page contains the links to the individual UML pages. Please see below for the links.
 
-[UML: INPUT](https://github.com/sachag678/JLOAF/wiki/UML:-Input)
-[UML: ACTION]()
+1. [UML: INPUT](https://github.com/sachag678/JLOAF/wiki/UML:-Input)
+
+2. [UML: ACTION]()
+
+3. [UML: SIMILARITY]()
+
+
 
 
 
