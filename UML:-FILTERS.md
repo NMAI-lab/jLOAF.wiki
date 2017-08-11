@@ -1,6 +1,6 @@
 ![filters](https://github.com/sachag678/JLOAF/blob/master/UML/filter.png)
 
-## Filters reduce the size of the casebase
+## Filters are responsible for reducing the size of the casebase
 
 The Filter interface in the jLOAF framework follows the strategy pattern, where this interface has one method called filter, which is responsible for filtering the case base, and all the filters that implement it have their own implementations of that method. Filtering happens in the preprocessing phase so that the number of cases in the case base can be reduced, which will lead to faster retrievals of cases during run-time.
 the following sections give a brief explanation of the filters in this framework:
