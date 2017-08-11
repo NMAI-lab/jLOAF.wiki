@@ -1,1 +1,2 @@
 ![filters](https://github.com/sachag678/JLOAF/blob/master/UML/filter.png)
+the Filter interface in the jloaf framework follows the strategy pattern, where this interface has one method called filter, and all the filters that implement it have their own implementations of that method. Filtering usually happens in the preprocessing phase so that the number of cases in the case base can be reduced, which will lead to faster retrievals of cases during run-time.
