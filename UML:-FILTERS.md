@@ -14,10 +14,10 @@ Feature Selection filters can be broken down into two sections:
 
 1.2- Weight Selection, such as HillClimbingAlgrithm and GeneticAlgorithm, these classes put weights on the features rather than removing any of them.
 
-2- **Clustering **
+2- **Clustering**
 
 The algorithms look for similar cases and combines them into one, so it can reduce the number of cases. there is more than a way to clustering, which is why the clustering class was made into an abstract class, and the different clustering classes extended it, again the template method pattern was used here.
 
-3- **Sampling **
+3- **Sampling**
 
 Reduces the number of cases in the case base. It can do this by oversampling or undersampling the minority or majority classes. However our algorithm does sampling in a novel manner by only making a an empty casebase and then adding new cases to it only if it couldn't predict the correct class for that case. This way it only adds cases that provide new information. 
