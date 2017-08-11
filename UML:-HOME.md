@@ -4,9 +4,9 @@ This page contains the links to the individual UML pages. Please see below for t
 
 1. [UML: INPUT](https://github.com/sachag678/JLOAF/wiki/UML:-Input)
 
-2. [UML: ACTION]()
+2. [UML: ACTION](https://github.com/sachag678/JLOAF/wiki/UML:-ACTION)
 
-3. [UML: SIMILARITY]()
+3. [UML: SIMILARITY](https://github.com/sachag678/JLOAF/wiki/UML:-SIMILARITY)
 
 
 
