@@ -1,6 +1,6 @@
 ![filters](https://github.com/sachag678/JLOAF/blob/master/UML/filter.png)
 the Filter interface in the jloaf framework follows the strategy pattern, where this interface has one method called filter, which is responsible for filtering the case base, and all the filters that implement it have their own implementations of that method. Filtering usually happens in the preprocessing phase so that the number of cases in the case base can be reduced, which will lead to faster retrievals of cases during run-time.
-the following sections give a brief explanation of the filters in this framework:
+the following sections give a brief explanation of the filters in this framework:\n
 1-FeatureSelection:
 FeatureSelection is a filter that filters the features of the inputs of the cases, rather than the cases them selves. It still implements the Filter interface, but it is an Abstract Class that many filters of the same behavior, which filter features rather than cases, extend. the Template Method pattern is used for the FeatureSelection filtering, where all feature-selection filters implement the filterFeature method in the FeatureSelection Abstract class.
 Feature Selection filters can be broken down into two sections:
