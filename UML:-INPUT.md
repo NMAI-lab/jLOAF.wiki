@@ -1,2 +1,5 @@
 This page has the UML diagram that explains the structure of the input in the jLOAF framework
 ![input](https://github.com/sachag678/JLOAF/blob/master/UML/input.png)
+The Input in the JLoaf framework represents the state of the domain space. An input could either be an Atomic or a Complex Input, and it has a name that describes it. an Atomic input is at the atomic level, it only has one feature which is a representation of a double value. A complex Input is a set of inputs, that could either be Atomic or Complex. for example, a complex input might have three atomic inputs and one complex input, which has two atomic inputs.
+The State-Based Input represents a run in the domain, which means it is a trace of inputs and actions, hence comes the name state-Based. The state-Based input has two components, an input that could only be atomic or complex, and a case. The Case itself in the state-Based Input has an input and an Action where the input itself is a state-Based input that has an input and a case. This recursive relation is what structures the state-Based Input.
+In the Jloaf framework, any input, in any case, is a state-Based Input(a run).
