@@ -16,11 +16,11 @@ To test an agent that uses the jloaf frame work, one has to follow these steps:
 
 5.1: an array of string that must have the name of the log files that correspond to your agent experiment. These log files will be then parsed and converted to casebases, using the reateArrayOfCaseBaseNames method that you created earlier.
 
-5.2: a filter that you wish to use to filter your casebase, See [UML: FILTER] (), note that filtering happens in the preprocessing phase of the testing. If you wish not to use a filter, you could pass this function the NoFilter filter.
+5.2: a filter that you wish to use to filter your casebase, See [UML: FILTER](https://github.com/sachag678/JLOAF/wiki/UML:-FILTERS), note that filtering happens in the preprocessing phase of the testing. If you wish not to use a filter, you could pass this function the NoFilter filter.
 
 5.3: a string that represents the name of the output file, in which you would like to store the performance results.
 
-5.4: a Reasoner. See [UML: Reasoning] ()
+5.4: a Reasoner. See [UML: Reasoning](https://github.com/sachag678/JLOAF/wiki/UML:-REASONING)
 
 5.5: a String representation of the state-Based Similarity you would like to use. If you want to use the default one, pass it null.
 
