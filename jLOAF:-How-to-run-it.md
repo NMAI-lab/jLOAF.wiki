@@ -4,13 +4,13 @@ This page will explain to the user how to run/Test any agent that is using the j
 
 To test an agent that uses the jloaf frame work, one has to follow these steps:
 
-1- set up the agent in the correct way using jloaf. See [how to set it up]()
+1- set up the agent in the correct way using jloaf. See [how to set it up](https://github.com/sachag678/JLOAF/wiki/jLOAF:-How-to-set-it-up)
 
 2- create a class that extends PeformanceEvaluator class from jloaf.
 
 3-Override the createAgent method from PerformanceEvaluator class, that creates a new instance of your agent and returns it.
 
-4-Override the createArrayOfCaseBaseNames method from the PerformanceEvaluator class, this method takes an array of strings, which are the names of the log files of your agent experiments, then your method will have to use the parser that you created to parse your log files into casebases. As it might be mentioned in [how to set it up](), a parser should be able to return a string representation of the name of the file that store the casebase. Store the name(s) of your file(s) in an array of String(s) and return that Array.
+4-Override the createArrayOfCaseBaseNames method from the PerformanceEvaluator class, this method takes an array of strings, which are the names of the log files of your agent experiments, then your method will have to use the parser that you created to parse your log files into casebases. As it might be mentioned in [how to set it up](https://github.com/sachag678/JLOAF/wiki/jLOAF:-How-to-set-it-up), a parser should be able to return a string representation of the name of the file that store the casebase. Store the name(s) of your file(s) in an array of String(s) and return that Array.
 
 5- now you have everything set to start your test. Create the main function, and in the main function create an instance of the class that extends the performanceEvaluator class, to test the performance of the agent under the functionalities of the jloaf frameWork, you must invoke the performanceEvaluatorMethod, which is presented in the PerformanceEvaluator class. This method has the following arguments:
 
