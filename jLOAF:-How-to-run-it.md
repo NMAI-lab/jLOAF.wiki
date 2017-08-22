@@ -1,5 +1,3 @@
-**currently underway**
-
 This page will explain to the user how to run/Test any agent that is using the jloaf framework:
 
 To test an agent that uses the jloaf frame work, one has to follow these steps:
