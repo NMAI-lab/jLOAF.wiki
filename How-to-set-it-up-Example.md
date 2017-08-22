@@ -16,7 +16,7 @@ Figure 2.
 As you can see in figure 2, the run method takes an Input as an argument and returns an action. This is the method that will be used by your agent to predict the actions of you agent after you have trained it; but how do we train it you might ask? Well the answer lies in the train method.
 
 The train method takes a casebase as an argument, a reasoner r, and does not return anything.
-The casebase that the train method takes is the case base that’s going to hold all your cases from previous experiments, and the “Reasoning” object represents the reasoning your agent is going to use to predict actions once it receives a new input. To know more about the reasoning class and the different reasoners the jloaf framework supports, you can got to ….
+The casebase that the train method takes is the case base that’s going to hold all your cases from previous experiments, and the “Reasoning” object represents the reasoning your agent is going to use to predict actions once it receives a new input. To know more about the reasoning class and the different reasoners the jloaf framework supports, you can got to [Reasoning](https://github.com/sachag678/JLOAF/wiki/UML:-REASONING).
 
 Now After finishing the agent class, you are almost done! The only thing that you have left is the create your case base, and that is an easy task for the most part of it. To create a caseBase you have two options:
 
