@@ -10,7 +10,7 @@ As you can see in Figure 1 above, you do not have to worry about what to pass to
 
 2-	Override two of the super class methods, one is the run method, the second is the train method.
 
- 
+ ![](https://github.com/sachag678/JLOAF/blob/master/methods.png)
 Figure 2.
 
 As you can see in figure 2, the run method takes an Input as an argument and returns an action. This is the method that will be used by your agent to predict the actions of you agent after you have trained it; but how do we train it you might ask? Well the answer lies in the train method.
@@ -36,7 +36,7 @@ Now that you have an idea about the structure of the casebase in jloaf, let us s
 4-	For each input and action pair class the createThenAdd method of you casebase instance, and pass it those input and action pair.
 
 After Adding all the inputs and the actions that you must add, your casebase would be complete, and you would be able to start your testing right away. Here’s an example from our sample agent that shows how to manually create your case base, and train your agent with it.
- 
+ ![](https://github.com/sachag678/JLOAF/blob/master/createion.png)
 Figure 3.
 
 As you can see, in our sample agent, only Atomic inputs were used, given the simplicity of our domain’s inputs. We started by creating Features for our inputs, since each atomic input must have a feature. Then we created The Actions that correspond to our inputs, and then we called the createThenAdd method passing it pairs of inputs and Actions. Notice here two things that we haven’t mentioned before, atomicStrategy and stateStrategy. The atomicStrategy is an instance of the AtomicSimilarityMetricStrategy, this is the strategy that is used by the agent’s reasoner to compare Atomic inputs with each other and you must pass it upon creating new atomic inputs.There is a wide selection of those strategies supported by our frame work. For more information about the Atomic Strategies visit:
