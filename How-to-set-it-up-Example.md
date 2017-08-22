@@ -3,7 +3,7 @@ First, let’s start with a brief explanation of the agent’s behavior: The age
 To set this agent up, one must follow these steps:
 
 1-	Create an Agent Class that extends the Agent class in our frame work. This will force you to create a constructor in you agent class, so you can call the super constructor in it. 
- 
+ ![](https://github.com/sachag678/JLOAF/blob/master/agent.png)
 Figure 1.
 
 As you can see in Figure 1 above, you do not have to worry about what to pass to the super constructor, just pass them null for now.
