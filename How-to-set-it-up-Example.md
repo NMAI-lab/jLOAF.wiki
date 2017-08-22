@@ -24,7 +24,7 @@ Now After finishing the agent class, you are almost done! The only thing that yo
 
 2-	Create the case base manually.
 
-In both cases, one must have some idea about the structure of the Casebase, Case, Input, and Action classes in our framework. To obtain that knowledge, we strongly recommend that you visit:
+In both cases, one must have some idea about the structure of the Casebase, Case, Input, and Action classes in our framework. To obtain that knowledge, we strongly recommend that you visit: [inputs](https://github.com/sachag678/JLOAF/wiki/UML:-INPUT) and [actions](https://github.com/sachag678/JLOAF/wiki/UML:-ACTION)
 Now that you have an idea about the structure of the casebase in jloaf, let us start talking about the second option. To create a casebase manually, these are the steps one shall follow:
 
 1-	Create an instance of the casebase class. The caseBase will originally be empty.
@@ -39,7 +39,7 @@ After Adding all the inputs and the actions that you must add, your casebase wou
  ![](https://github.com/sachag678/JLOAF/blob/master/createion.png)
 Figure 3.
 
-As you can see, in our sample agent, only Atomic inputs were used, given the simplicity of our domain’s inputs. We started by creating Features for our inputs, since each atomic input must have a feature. Then we created The Actions that correspond to our inputs, and then we called the createThenAdd method passing it pairs of inputs and Actions. Notice here two things that we haven’t mentioned before, atomicStrategy and stateStrategy. The atomicStrategy is an instance of the AtomicSimilarityMetricStrategy, this is the strategy that is used by the agent’s reasoner to compare Atomic inputs with each other and you must pass it upon creating new atomic inputs.There is a wide selection of those strategies supported by our frame work. For more information about the Atomic Strategies visit:
+As you can see, in our sample agent, only Atomic inputs were used, given the simplicity of our domain’s inputs. We started by creating Features for our inputs, since each atomic input must have a feature. Then we created The Actions that correspond to our inputs, and then we called the createThenAdd method passing it pairs of inputs and Actions. Notice here two things that we haven’t mentioned before, atomicStrategy and stateStrategy. The atomicStrategy is an instance of the AtomicSimilarityMetricStrategy, this is the strategy that is used by the agent’s reasoner to compare Atomic inputs with each other and you must pass it upon creating new atomic inputs.There is a wide selection of those strategies supported by our frame work. For more information about the Atomic Strategies visit:[strategies](https://github.com/sachag678/JLOAF/wiki/UML:-STRATEGY)
 The stateStrategy is an instance of the StateBaseSimilarity class, again it is also the strategy used by the agent’s reasoner to compare runs with each other and you must pass it to the createThenAdd method. For more information about the StateBasedSimilarity Class please visit: 
 
 The last line of the figure above, shows how you are supposed to pass your newly created casebase to the agent alongside with a reasoner of your choice. After the previous steps are done, all you have to do is to test/run your agent, for more information about that matter, please visit: 
