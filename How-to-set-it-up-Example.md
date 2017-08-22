@@ -1,3 +1,4 @@
+EDIT REQUIRED FOR train(Reasoning(CaseBase))
 This is a simple example that could help the user understand the steps they must go through in order to set an agent of any domain in our framework, and test it or run it.
 First, let’s start with a brief explanation of the agent’s behavior: The agent simply takes an integer x as an input and returns an integer x+1 as an output.
 To set this agent up, one must follow these steps:
