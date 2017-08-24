@@ -45,7 +45,7 @@ As you can see, in our sample agent, only Atomic inputs were used, given the sim
 
 The stateStrategy is an instance of the StateBaseSimilarity class, again it is also the strategy used by the agent’s reasoner to compare runs with each other and you must pass it to the createThenAdd method. For more information about the Strategies supported by our framework visit [strategies](https://github.com/sachag678/JLOAF/wiki/UML:-SIMILARITY) 
 
-The last line of the figure above, shows how you are supposed to pass your newly created casebase to a Reasoner then pass that reasoner to the agent. After the previous steps are done, all you have to do is to test/run your agent. For more information about that matter, please visit: [How to Run]()
+The last line of the figure above, shows how you are supposed to pass your newly created casebase to a Reasoner then pass that reasoner to the agent. After the previous steps are done, all you have to do is to test/run your agent. For more information about that matter, please visit: [How to Run](https://github.com/sachag678/JLOAF/wiki/jLOAF:-How-to-run-it)
 
 
 
