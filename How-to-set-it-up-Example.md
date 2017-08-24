@@ -17,8 +17,8 @@ Figure 2.
 
 As you can see in figure 2, the run method takes an Input as an argument and returns an action. This is the method that will be used by your agent to predict the actions of you agent after you have trained it; but how do we train it you might ask? Well the answer lies in the train method.
 
-The train method takes a casebase as an argument, a reasoner r, and does not return anything.
-The casebase that the train method takes is the case base that’s going to hold all your cases from previous experiments, and the “Reasoning” object represents the reasoning your agent is going to use to predict actions once it receives a new input. To know more about the reasoning class and the different reasoners the jloaf framework supports, you can got to [Reasoning](https://github.com/sachag678/JLOAF/wiki/UML:-REASONING).
+The train method takes a reasoner r as an argument and does not return anything.
+The “Reasoning” object represents the reasoning your agent is going to use to predict actions once it receives a new input. The Reasoner takes a casebase, which holds cases from previous experiments of your Agent. To know more about the reasoning class and the different reasoners the jloaf framework supports, you can go to [Reasoning](https://github.com/sachag678/JLOAF/wiki/UML:-REASONING).
 
 Now After finishing the agent class, you are almost done! The only thing that you have left is the create your case base, and that is an easy task for the most part of it. To create a caseBase you have two options:
 
@@ -45,7 +45,7 @@ As you can see, in our sample agent, only Atomic inputs were used, given the sim
 
 The stateStrategy is an instance of the StateBaseSimilarity class, again it is also the strategy used by the agent’s reasoner to compare runs with each other and you must pass it to the createThenAdd method. For more information about the Strategies supported by our framework visit [strategies](https://github.com/sachag678/JLOAF/wiki/UML:-SIMILARITY) 
 
-The last line of the figure above, shows how you are supposed to pass your newly created casebase to the agent alongside with a reasoner of your choice. After the previous steps are done, all you have to do is to test/run your agent, for more information about that matter, please visit: 
+The last line of the figure above, shows how you are supposed to pass your newly created casebase to a Reasoner then pass that reasoner to the agent. After the previous steps are done, all you have to do is to test/run your agent. For more information about that matter, please visit: [How to Run]()
 
 
 
