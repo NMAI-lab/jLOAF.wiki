@@ -1,4 +1,4 @@
-![action](https://github.com/sachag678/JLOAF/blob/master/UML/ActionUML.png)
+![action](https://github.com/NMAI-lab/JLOAF/blob/master/UML/ActionUML.png)
 
 ## Action contains the action performed by the agent.
 
