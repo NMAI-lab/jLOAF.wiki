@@ -1,4 +1,4 @@
-![filters](https://github.com/sachag678/JLOAF/blob/master/UML/filter.png)
+![filters](https://github.com/NMAI-lab/JLOAF/blob/master/UML/filter.png)
 
 ## Filters are responsible for reducing the size of the casebase
 
