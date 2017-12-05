@@ -1,4 +1,4 @@
-![reas](https://github.com/sachag678/JLOAF/blob/master/UML/reas.png)
+![reas](https://github.com/NMAI-lab/JLOAF/blob/master/UML/reas.png)
 
 ## The reasoner is responsible for learning the behavior of the expert and predicting an action for a given input. 
 
