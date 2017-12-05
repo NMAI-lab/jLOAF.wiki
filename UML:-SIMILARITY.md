@@ -1,1 +1,1 @@
-![strategy](https://github.com/sachag678/JLOAF/blob/master/UML/strategy.png)
+![strategy](https://github.com/NMAI-lab/JLOAF/blob/master/UML/strategy.png)
