@@ -23,7 +23,7 @@ There are multiple learning algorithms to choose from in the framework. These in
 The framework can be run in two ways, using a performanceEvaluator method which gives the user a little more control over which learning algorithms to use, as well as which filters to stack against each other. This is all done inside a main file which the user has to edit. The other method is to use TestingConfig which requires cmd line arguments to run, there is no user interaction with the main.java files. Both methods output all performance metrics to the console, write it to a CSV as well as write it to an sqllite DB. 
 
 ## Running an agent in an environment
-The agent will have to be connected to an outside environment. How this is done is upto the user. The user will have to follow the steps of setting up the agent and call the selectAction function which should take an input that has been converted from the environment perception into a Input object. The return of that function will have to be converted into something that the environment can understand. There is an example of this in krislet-jLOAF. 
+The agent will have to be connected to an outside environment. How this is done is upto the user. The user will have to follow the steps of setting up the agent and call the selectAction function which should take an input that has been converted from the environment perception into a Input object. The return of that function will have to be converted into something that the environment can understand. There is an example of this in [krislet-jLOAF](https://github.com/NMAI-lab/Krislet_jLOAF). 
 
 
 
